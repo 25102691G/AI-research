@@ -1,0 +1,7 @@
+{
+  "bocha_api": {
+    "api_key": "sk-e46220526f1b45d191d5b819d04e5b24",
+    "base_url": "https://api.bocha.cn/v1/web-search",
+    "timeout": 30
+  }
+}

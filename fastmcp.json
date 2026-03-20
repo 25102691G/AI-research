@@ -1,0 +1,14 @@
+{
+  "name": "ai-research-commander-mcp",
+  "transport": "sse",
+  "host": "0.0.0.0",
+  "port": 8000,
+  "cors": true,
+  "source": {
+    "type": "filesystem",
+    "path": "./app/mcp_server.py:mcp"
+  },
+  "deployment": {
+    "log_level": "INFO"
+  }
+}

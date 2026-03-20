@@ -1,0 +1,16 @@
+# Python bytecode
+__pycache__/
+
+# logs
+logs/
+
+# output
+output/
+
+# local sqlite db
+research_commander.db
+research_commander.db-wal
+research_commander.db-shm
+
+# md
+*.md
